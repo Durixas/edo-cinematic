@@ -26,12 +26,9 @@ LEAVES = {
 
 
 def master_phase():
-    """Recreate pacing.save then ygwalk.solar, including both float32 round trips."""
-    import pacing
-    import ygwalk
-    x = np.arange(1, pacing.FRAMES+1)
-    original = pacing.short((x-1)/30).astype('<f4')
-    return np.interp(np.interp(x, ygwalk.dst, ygwalk.src), x, original).astype('<f4')
+    """Use D17's baked 60 Hz track, including all approved timing changes."""
+    from pathlib import Path
+    return np.fromfile(Path(__file__).resolve().parents[2]/'Cache/solar.dat', '<f4')
 
 
 def angles(spec, phase):

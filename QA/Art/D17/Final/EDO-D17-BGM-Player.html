@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>江户一镜到底 · 配乐版 · 4K 放映室</title>
+<style>
+*{box-sizing:border-box}body{background:#10171e;color:#e8e4d9;max-width:2160px;margin:auto;padding:2vw 3vw;font:15px/1.55 'Noto Sans CJK SC',system-ui,sans-serif}
+header,.bar,.transport{display:flex;align-items:center;gap:10px;flex-wrap:wrap;justify-content:space-between}h1{font-size:clamp(23px,2.3vw,38px);letter-spacing:.06em;font-weight:500;margin:.4em 0}
+header{margin-bottom:1.2vw;color:#f3ce98}small,time,.hint,footer{font-size:13px;color:#a0b1bd}
+main{display:grid;grid-template-columns:minmax(0,1fr) minmax(295px,24%);gap:2vw}video{width:100%;display:block;background:black;aspect-ratio:16/9}nav{overflow-y:auto;scrollbar-color:#485762 transparent;max-height:min(82vh,46vw);padding-right:9px}
+button,label,input{font:inherit;color:inherit;cursor:pointer;border:1px solid #45535c;border-radius:5px;background:#17212b;padding:6px 13px}
+nav button{text-align:left;width:100%;padding:11px 7px;display:grid;grid-template-columns:23px auto 76px;border:0;border-bottom:1px solid #2a3a45;gap:7px;align-items:center;background:none}
+button:hover,button.active,label:hover{background:#253340;color:#ffd89c}button.active{box-shadow:inset 3px 0 0 #efb568}
+.bar{border-bottom:1px solid #35404c;padding:12px 0}.transport{justify-content:start;margin-top:14px}#clock,time,b{font-variant-numeric:tabular-nums}#clock{color:#f5cf97}#place{font-size:18px}b{font-weight:500}
+input{width:108px;cursor:text}input#choose{display:none}label{color:#ece4d2;font-size:13px}#alert{color:#ffcd93}footer{margin-top:16px}
+@media(max-width:900px){main{display:block}nav{margin-top:22px;max-height:45vh}button{font-size:14px}.bar{padding:8px 0}}
+</style>
+<header><h1>江户一镜到底 · 配乐版</h1><div>3840 × 2160　 /　60 fps　 /　D17　 <label for="choose">打开本地 MP4</label><input id="choose" type="file" accept="video/mp4"></div></header>
+<main><article>
+<video id="movie" controls playsinline preload="metadata" aria-label="江户全城游览"></video>
+<div class="bar"><b id="place">歌舞伎町</b><div id="clock">00:00.000</div></div>
+<div class="transport"><button id="back">上一帧</button><button id="next">下一帧</button><input type="number" min="1" max="22544" id="goto" placeholder="帧号" aria-label="帧号"><button id="jump">定位</button><button id="full">全屏</button></div>
+<p id="alert" role="status"></p><footer>按章节跳转，暂停后可用左右方向键逐帧查看。F1 对应 00:00.000。<br>将页面与 EDO-D17-4K60-BGM.mp4 放在同一文件夹，或选择本地视频。视频仅在本机播放。</footer>
+</article><nav aria-label="章节"><button data-frame="1"><small>01</small><span>歌舞伎町</span><time>00:00.000</time></button><button data-frame="1048"><small>02</small><span>万事屋／登势酒馆</span><time>00:17.450</time></button><button data-frame="2549"><small>03</small><span>歌舞伎町</span><time>00:42.467</time></button><button data-frame="2914"><small>04</small><span>料理店与其他商铺</span><time>00:48.550</time></button><button data-frame="3437"><small>05</small><span>歌舞伎町商店街拱门</span><time>00:57.267</time></button><button data-frame="3677"><small>06</small><span>高天原</span><time>01:01.267</time></button><button data-frame="4977"><small>07</small><span>歌舞伎町商店街拱门</span><time>01:22.933</time></button><button data-frame="5425"><small>08</small><span>赫德罗花店</span><time>01:30.400</time></button><button data-frame="5464"><small>09</small><span>MADAO的纸箱之家</span><time>01:31.050</time></button><button data-frame="6234"><small>10</small><span>赫德罗花店</span><time>01:43.883</time></button><button data-frame="6618"><small>11</small><span>赫德罗树顶住所</span><time>01:50.283</time></button><button data-frame="7035"><small>12</small><span>大江户病院</span><time>01:57.233</time></button><button data-frame="8098"><small>13</small><span>江户河岸及桥梁</span><time>02:14.950</time></button><button data-frame="8498"><small>14</small><span>港口、码头与仓库</span><time>02:21.617</time></button><button data-frame="8909"><small>15</small><span>飞行衔接</span><time>02:28.467</time></button><button data-frame="9227"><small>16</small><span>漂移星大使馆</span><time>02:33.767</time></button><button data-frame="9812"><small>17</small><span>飞行衔接</span><time>02:43.517</time></button><button data-frame="10118"><small>18</small><span>江户中央终端／宇宙航运高塔</span><time>02:48.617</time></button><button data-frame="10424"><small>19</small><span>飞行衔接</span><time>02:53.717</time></button><button data-frame="10685"><small>20</small><span>江户城／将军府</span><time>02:58.067</time></button><button data-frame="12955"><small>21</small><span>飞行衔接</span><time>03:35.900</time></button><button data-frame="13091"><small>22</small><span>柳生宅邸</span><time>03:38.167</time></button><button data-frame="13136"><small>23</small><span>飞行衔接</span><time>03:38.917</time></button><button data-frame="13193"><small>24</small><span>柳生宅邸</span><time>03:39.867</time></button><button data-frame="15608"><small>25</small><span>飞行衔接</span><time>04:20.117</time></button><button data-frame="15860"><small>26</small><span>真选组屯所</span><time>04:24.317</time></button><button data-frame="17699"><small>27</small><span>飞行衔接</span><time>04:54.967</time></button><button data-frame="18002"><small>28</small><span>恒道馆／志村家</span><time>05:00.017</time></button><button data-frame="18572"><small>29</small><span>飞行衔接</span><time>05:09.517</time></button><button data-frame="18738"><small>30</small><span>志村家相关墓地</span><time>05:12.283</time></button><button data-frame="19052"><small>31</small><span>飞行衔接</span><time>05:17.517</time></button><button data-frame="19484"><small>32</small><span>町内会会议所</span><time>05:24.717</time></button><button data-frame="19943"><small>33</small><span>小诊所（ヤミ医院）</span><time>05:32.367</time></button><button data-frame="20468"><small>34</small><span>飞行衔接</span><time>05:41.117</time></button><button data-frame="20802"><small>35</small><span>吉原天井、地下灯街与中心楼</span><time>05:46.683</time></button></nav></main>
+<script>
+const el=s=>document.getElementById(s),v=el('movie'),menu=document.querySelector('nav'),all=[...menu.children],N=22544;
+let shown=1,slot=-1,blob='';
+const pad=(n,k=2)=>String(n).padStart(k,'0');
+const code=t=>pad(Math.floor(t/60))+':'+pad(Math.floor(t%60))+'.'+pad(Math.round((t%1)*1000),3);
+function show(frame){
+ shown=Math.max(1,Math.min(N,frame));
+ const j=all.findLastIndex(b=>Number(b.dataset.frame)<=shown);
+ if(j!==slot){if(slot>=0)all[slot].classList.remove('active');slot=j;const b=all[j];b.classList.add('active');el('place').textContent=b.children[1].textContent;
+ if(b.offsetTop<menu.offsetTop+menu.scrollTop||b.offsetTop+b.offsetHeight>menu.offsetTop+menu.scrollTop+menu.clientHeight)menu.scrollTop=b.offsetTop-menu.offsetTop-menu.clientHeight*.35;}
+ el('clock').textContent=code((shown-1)/60)+'　/　'+code(N/60)+'　　 F'+pad(shown,5);
+}
+function move(n,stop=true){
+ if(v.readyState<1){el('alert').textContent='请先打开同目录的影片。';return;}
+ if(stop)v.pause();n=Math.max(1,Math.min(N,Math.round(n)));v.currentTime=(n-1+.03)/60;show(n);
+}
+all.forEach(b=>b.onclick=()=>move(+b.dataset.frame,false));
+el('back').onclick=()=>move(shown-1);el('next').onclick=()=>move(shown+1);
+el('jump').onclick=()=>{if(el('goto').value)move(+el('goto').value)};
+el('goto').onkeydown=e=>{if(e.key==='Enter')el('jump').click()};
+el('full').onclick=()=>{if(v.requestFullscreen)v.requestFullscreen();else if(v.webkitEnterFullscreen)v.webkitEnterFullscreen()};
+document.onkeydown=e=>{if(e.target.tagName==='INPUT'||e.target===v)return;if(['ArrowLeft','ArrowRight'].includes(e.key)){e.preventDefault();move(shown+(e.key==='ArrowLeft'?-1:1));}};
+v.addEventListener('timeupdate',()=>{if(!v.seeking)show(1+Math.floor(v.currentTime*60+.0001))});
+v.addEventListener('seeked',()=>show(1+Math.floor(v.currentTime*60+.0001)));
+v.addEventListener('error',()=>el('alert').textContent='请用右上角的按钮选择 4K 成片。');
+v.addEventListener('loadedmetadata',()=>{el('alert').textContent=Math.abs(v.duration-N/60)>.002?'当前视频时长与章节表不符。':'';show(1)});
+el('choose').onchange=e=>{if(!e.target.files.length)return;if(blob)URL.revokeObjectURL(blob);v.src=blob=URL.createObjectURL(e.target.files[0])};
+v.src='EDO-D17-4K60-BGM.mp4';show(1);
+</script></html>
