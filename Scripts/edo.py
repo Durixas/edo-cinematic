@@ -56,18 +56,51 @@ def export(baseline):
         print('scene.bin', digest, flush=True)
 
 
-def still(number, compare=False):
+def render_options():
     if not (CACHE / 'scene.bin').exists() or not (RENDER / 'renderer').is_file():
         sys.exit('Run python3 Scripts/edo.py setup first.')
-    if not 1 <= number <= 22429:
-        sys.exit('Frame outside D17 timeline (1..22429).')
     output = ROOT / 'out'
     output.mkdir(exist_ok=True)
     env = dict(os.environ, CACHE_DIR=str(CACHE), ART_STUDY='1', ART_VIEW='beauty',
                AA='2', SHUTTER='0')
-    for key in ('SCOUT', 'SECTION', 'DUSK'):
+    for key in ('SCOUT', 'SECTION', 'DUSK', 'ART_MATERIAL', 'ART_GRAIN', 'NO_POND_MIRROR', 'NO_TRAIL'):
         env.pop(key, None)
     cmd = ['vglrun', '-d', 'egl'] if os.getenv('EDO_VGL') == '1' else []
+    return cmd, output, env
+
+
+def preview(first, last, width):
+    if not 1 <= first <= last <= 22429:
+        sys.exit('Give a first and last frame within 1..22429.')
+    cmd, output, env = render_options()
+    dest = output / f'preview-{first}-{last}-{width}.mp4'
+    tmp = dest.with_suffix('.tmp.mp4')
+    options = ['./renderer', str(width), 'npr', '-', f'{first}-{last}']
+    with sp.Popen(cmd + options, cwd=RENDER, env=env, stdout=sp.PIPE) as renderer:
+        try:
+            sp.run(['ffmpeg', '-nostdin', '-y', '-v', 'error', '-xerror', '-f', 'rawvideo',
+                    '-pixel_format', 'rgb24', '-s', f'{width}x{width*9//16}', '-framerate', '60',
+                    '-i', 'pipe:0', '-vf', 'scale=out_color_matrix=bt709,format=yuv420p',
+                    '-c:v', 'libx264', '-threads', '10', '-preset', 'fast', '-crf', '13',
+                    '-g', '60', '-colorspace', 'bt709', '-color_primaries', 'bt709',
+                    '-color_trc', 'bt709', '-movflags', '+faststart', tmp],
+                   stdin=renderer.stdout, check=True)
+        finally:
+            renderer.stdout.close()
+        if renderer.wait():
+            sys.exit('Preview renderer failed.')
+    count = sp.check_output(['ffprobe','-v','error','-select_streams','v:0',
+        '-show_entries','stream=nb_frames','-of','csv=p=0',tmp])
+    if int(count) != last - first + 1:
+        sys.exit('Incomplete preview.')
+    tmp.replace(dest)
+    print(dest)
+
+
+def still(number, compare=False):
+    if not 1 <= number <= 22429:
+        sys.exit('Frame outside D17 timeline (1..22429).')
+    cmd, output, env = render_options()
     sp.run(cmd + ['./renderer', '3840', 'npr', output, str(number)],
            cwd=RENDER, env=env, check=True)
     png = output / f'F{number:04}.png'
@@ -86,9 +119,15 @@ def still(number, compare=False):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('command', choices=['setup', 'compile', 'export', 'verify',
-                                             'clearance', 'still', 'compare'])
+                                             'clearance', 'still', 'compare', 'preview'])
     parser.add_argument('frame', nargs='?', type=int, default=6796)
+    parser.add_argument('last', nargs='?', type=int)
+    parser.add_argument('--width', type=int, choices=[960, 1280, 1920], default=1920)
     args = parser.parse_args()
+    if args.command == 'preview':
+        if args.last is None:
+            parser.error('preview requires first and last frame numbers')
+        preview(args.frame, args.last, args.width)
     if args.command in ('setup', 'compile'):
         compile_renderer()
     if args.command in ('setup', 'export'):
