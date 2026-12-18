@@ -1,0 +1,16 @@
+id,source,scope
+C10,WestWard.blend / custom authored environment,film
+T_*,C10 authored procedural materials,film
+Research,869 supplied PNG files,private comparison only
+SK_Supplied,game-only character excluded,excluded
+Score,no music or broadcast audio,none
+Noto,system Noto CJK outlines / SIL OFL,geometric text
+COAST,project-authored bay terrain and harbour meshes,film
+ESTATES,project-authored editable gardens and interior additions,film
+CITY,project-authored skyline streets and traffic additions,film
+UNDERGROUND,project-authored lantern district and access geometry,film
+GLSL,project-authored shader code and procedural surfaces,film
+CJK_FONT,outline terms in Research/Noto-CJK-Copyright.txt,no font binary distributed
+MOVIE,local project preview and still renders,review only
+YR01-20,supplied reference files in YR,private comparison only
+YR_MODEL,locally modelled twin iron covers and traditional street fixtures,film

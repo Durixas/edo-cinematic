@@ -1,0 +1,51 @@
+# Downloaded / locally edited Blender scenes and generated geometry
+*.blend
+*.blend[0-9]*
+*.blend@
+*.blend.tmp
+*.bin
+*.bin.tmp
+*.partial
+*.tmp
+*.part
+*.zip
+*.tar.*
+# External media and private references
+*.mp3
+*.wav
+*.aac
+*.m4a
+*.mp4
+*.mov
+*.mkv
+*.h264
+*.rgb
+*.yuv
+Research/
+private/
+references/
+# Native builds, outputs and effective scene fingerprints
+/QA/Art/D17/Render/renderer
+/QA/Art/D17/Render/checks
+/QA/Art/D17/pilot.sha256
+/QA/Art/D17/verify/*.json
+/QA/Art/D17/verify/*.csv
+/QA/Art/D17/Final/*
+!/QA/Art/D17/Final/*.py
+!/QA/Art/D17/Final/*.html
+/QA/Art/D17/Final/Progress.html
+/out/
+/build/
+# Local environments
+*.log
+*.lock
+*.pyc
+__pycache__/
+.venv/
+.env
+.env.*
+*.pem
+*.key
+.vscode/
+.idea/
+.DS_Store
