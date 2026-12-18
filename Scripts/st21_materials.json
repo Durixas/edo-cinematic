@@ -1,0 +1,761 @@
+{
+  "M_STBeam": {
+    "color": [
+      0.052861,
+      0.030713,
+      0.024158
+    ],
+    "texture": "grain",
+    "roughness": 0.78,
+    "metallic": 0,
+    "emission": 0
+  },
+  "M_STPost": {
+    "color": [
+      0.124772,
+      0.066626,
+      0.031896
+    ],
+    "texture": "grain",
+    "roughness": 0.78,
+    "metallic": 0,
+    "emission": 0
+  },
+  "M_STBoard": {
+    "color": [
+      0.304987,
+      0.177888,
+      0.0865
+    ],
+    "texture": "grain",
+    "roughness": 0.78,
+    "metallic": 0,
+    "emission": 0
+  },
+  "M_STWalnut": {
+    "color": [
+      0.177888,
+      0.093059,
+      0.046665
+    ],
+    "texture": "grain",
+    "roughness": 0.78,
+    "metallic": 0,
+    "emission": 0
+  },
+  "M_STWood": {
+    "color": [
+      0.226966,
+      0.111932,
+      0.066626
+    ],
+    "texture": "grain",
+    "roughness": 0.78,
+    "metallic": 0,
+    "emission": 0
+  },
+  "M_STFloor": {
+    "color": [
+      0.187821,
+      0.0865,
+      0.051269
+    ],
+    "texture": "grain",
+    "roughness": 0.78,
+    "metallic": 0,
+    "emission": 0
+  },
+  "M_STChestnut": {
+    "color": [
+      0.219526,
+      0.102242,
+      0.059511
+    ],
+    "texture": "grain",
+    "roughness": 0.78,
+    "metallic": 0,
+    "emission": 0
+  },
+  "M_STCedar": {
+    "color": [
+      0.462077,
+      0.262251,
+      0.0865
+    ],
+    "texture": "grain",
+    "roughness": 0.78,
+    "metallic": 0,
+    "emission": 0
+  },
+  "M_STOak": {
+    "color": [
+      0.552011,
+      0.313989,
+      0.114435
+    ],
+    "texture": "grain",
+    "roughness": 0.78,
+    "metallic": 0,
+    "emission": 0
+  },
+  "M_STDesk": {
+    "color": [
+      0.130136,
+      0.039546,
+      0.030713
+    ],
+    "texture": "grain",
+    "roughness": 0.78,
+    "metallic": 0,
+    "emission": 0
+  },
+  "M_STPlaque": {
+    "color": [
+      0.752942,
+      0.462077,
+      0.168269
+    ],
+    "texture": "grain",
+    "roughness": 0.78,
+    "metallic": 0,
+    "emission": 0
+  },
+  "M_STBark": {
+    "color": [
+      0.109462,
+      0.066626,
+      0.03434
+    ],
+    "texture": "grain",
+    "roughness": 0.78,
+    "metallic": 0,
+    "emission": 0
+  },
+  "M_STIvory": {
+    "color": [
+      0.938686,
+      0.887923,
+      0.693872
+    ],
+    "texture": "lime",
+    "roughness": 0.78,
+    "metallic": 0,
+    "emission": 0
+  },
+  "M_STGreen": {
+    "color": [
+      0.514918,
+      0.665387,
+      0.187821
+    ],
+    "texture": "lime",
+    "roughness": 0.78,
+    "metallic": 0,
+    "emission": 0
+  },
+  "M_STMist": {
+    "color": [
+      0.630757,
+      0.73791,
+      0.603827
+    ],
+    "texture": "lime",
+    "roughness": 0.78,
+    "metallic": 0,
+    "emission": 0
+  },
+  "M_STYellow": {
+    "color": [
+      0.752942,
+      0.693872,
+      0.266356
+    ],
+    "texture": "lime",
+    "roughness": 0.78,
+    "metallic": 0,
+    "emission": 0
+  },
+  "M_STRoof": {
+    "color": [
+      0.165132,
+      0.234551,
+      0.296138
+    ],
+    "texture": "stone",
+    "roughness": 0.78,
+    "metallic": 0,
+    "emission": 0
+  },
+  "M_STRidge": {
+    "color": [
+      0.262251,
+      0.332452,
+      0.361307
+    ],
+    "texture": "stone",
+    "roughness": 0.78,
+    "metallic": 0,
+    "emission": 0
+  },
+  "M_STSlate": {
+    "color": [
+      0.08022,
+      0.119538,
+      0.174647
+    ],
+    "texture": "stone",
+    "roughness": 0.78,
+    "metallic": 0,
+    "emission": 0
+  },
+  "M_STStone": {
+    "color": [
+      0.318547,
+      0.341914,
+      0.296138
+    ],
+    "texture": "stone",
+    "roughness": 0.78,
+    "metallic": 0,
+    "emission": 0
+  },
+  "M_STPebble": {
+    "color": [
+      0.412543,
+      0.401978,
+      0.296138
+    ],
+    "texture": "stone",
+    "roughness": 0.78,
+    "metallic": 0,
+    "emission": 0
+  },
+  "M_STPaver": {
+    "color": [
+      0.351533,
+      0.366253,
+      0.332452
+    ],
+    "texture": "stone",
+    "roughness": 0.78,
+    "metallic": 0,
+    "emission": 0
+  },
+  "M_STGrout": {
+    "color": [
+      0.590619,
+      0.617207,
+      0.630757
+    ],
+    "texture": "stone",
+    "roughness": 0.78,
+    "metallic": 0,
+    "emission": 0
+  },
+  "M_STEdge": {
+    "color": [
+      0.174647,
+      0.194618,
+      0.177888
+    ],
+    "texture": "stone",
+    "roughness": 0.78,
+    "metallic": 0,
+    "emission": 0
+  },
+  "M_STCurb": {
+    "color": [
+      0.462077,
+      0.467784,
+      0.434154
+    ],
+    "texture": "stone",
+    "roughness": 0.78,
+    "metallic": 0,
+    "emission": 0
+  },
+  "M_STRock": {
+    "color": [
+      0.187821,
+      0.258183,
+      0.234551
+    ],
+    "texture": "stone",
+    "roughness": 0.78,
+    "metallic": 0,
+    "emission": 0
+  },
+  "M_STTile": {
+    "color": [
+      0.238398,
+      0.337164,
+      0.371238
+    ],
+    "texture": "stone",
+    "roughness": 0.78,
+    "metallic": 0,
+    "emission": 0
+  },
+  "M_STTileB": {
+    "color": [
+      0.212231,
+      0.313989,
+      0.346704
+    ],
+    "texture": "stone",
+    "roughness": 0.78,
+    "metallic": 0,
+    "emission": 0
+  },
+  "M_STTileC": {
+    "color": [
+      0.371238,
+      0.533276,
+      0.564712
+    ],
+    "texture": "stone",
+    "roughness": 0.78,
+    "metallic": 0,
+    "emission": 0
+  },
+  "M_STSoil": {
+    "color": [
+      0.775822,
+      0.57758,
+      0.23074
+    ],
+    "texture": "earth",
+    "roughness": 0.78,
+    "metallic": 0,
+    "emission": 0
+  },
+  "M_STFleck": {
+    "color": [
+      0.584078,
+      0.412543,
+      0.174647
+    ],
+    "texture": "earth",
+    "roughness": 0.78,
+    "metallic": 0,
+    "emission": 0
+  },
+  "M_STClay": {
+    "color": [
+      0.822786,
+      0.55834,
+      0.246201
+    ],
+    "texture": "earth",
+    "roughness": 0.78,
+    "metallic": 0,
+    "emission": 0
+  },
+  "M_STSilk": {
+    "color": [
+      0.938686,
+      0.887923,
+      0.730461
+    ],
+    "texture": "weave",
+    "roughness": 0.78,
+    "metallic": 0,
+    "emission": 0
+  },
+  "M_STRice": {
+    "color": [
+      1.0,
+      0.913099,
+      0.665387
+    ],
+    "texture": "weave",
+    "roughness": 0.78,
+    "metallic": 0,
+    "emission": 0
+  },
+  "M_STMat": {
+    "color": [
+      0.822786,
+      0.637597,
+      0.111932
+    ],
+    "texture": "weave",
+    "roughness": 0.78,
+    "metallic": 0,
+    "emission": 0
+  },
+  "M_STRush": {
+    "color": [
+      0.73791,
+      0.590619,
+      0.099899
+    ],
+    "texture": "weave",
+    "roughness": 0.78,
+    "metallic": 0,
+    "emission": 0
+  },
+  "M_STHem": {
+    "color": [
+      0.119538,
+      0.138432,
+      0.045186
+    ],
+    "texture": "weave",
+    "roughness": 0.78,
+    "metallic": 0,
+    "emission": 0
+  },
+  "M_STPad": {
+    "color": [
+      0.141263,
+      0.025187,
+      0.051269
+    ],
+    "texture": "weave",
+    "roughness": 0.78,
+    "metallic": 0,
+    "emission": 0
+  },
+  "M_STPlum": {
+    "color": [
+      0.138432,
+      0.07036,
+      0.234551
+    ],
+    "texture": "weave",
+    "roughness": 0.78,
+    "metallic": 0,
+    "emission": 0
+  },
+  "M_STQuilt": {
+    "color": [
+      0.287441,
+      0.278894,
+      0.439657
+    ],
+    "texture": "weave",
+    "roughness": 0.78,
+    "metallic": 0,
+    "emission": 0
+  },
+  "M_STLavender": {
+    "color": [
+      0.386429,
+      0.208637,
+      0.351533
+    ],
+    "texture": "weave",
+    "roughness": 0.78,
+    "metallic": 0,
+    "emission": 0
+  },
+  "M_STBand": {
+    "color": [
+      0.155926,
+      0.318547,
+      0.046665
+    ],
+    "texture": "weave",
+    "roughness": 0.78,
+    "metallic": 0,
+    "emission": 0
+  },
+  "M_STIndigo": {
+    "color": [
+      0.030713,
+      0.039546,
+      0.08022
+    ],
+    "texture": "weave",
+    "roughness": 0.78,
+    "metallic": 0,
+    "emission": 0
+  },
+  "M_STPaper": {
+    "color": [
+      1.0,
+      0.973445,
+      0.854993
+    ],
+    "texture": "weave",
+    "roughness": 0.78,
+    "metallic": 0,
+    "emission": 0.16
+  },
+  "M_STInk": {
+    "color": [
+      0.014444,
+      0.011612,
+      0.016807
+    ],
+    "texture": null,
+    "roughness": 0.78,
+    "metallic": 0,
+    "emission": 0
+  },
+  "M_STIron": {
+    "color": [
+      0.038204,
+      0.042311,
+      0.056128
+    ],
+    "texture": null,
+    "roughness": 0.39,
+    "metallic": 0.46,
+    "emission": 0
+  },
+  "M_STSteel": {
+    "color": [
+      0.165132,
+      0.191202,
+      0.23074
+    ],
+    "texture": null,
+    "roughness": 0.78,
+    "metallic": 0.46,
+    "emission": 0
+  },
+  "M_STCopper": {
+    "color": [
+      0.250158,
+      0.090842,
+      0.066626
+    ],
+    "texture": null,
+    "roughness": 0.78,
+    "metallic": 0,
+    "emission": 0
+  },
+  "M_STMetal": {
+    "color": [
+      0.55834,
+      0.637597,
+      0.672443
+    ],
+    "texture": null,
+    "roughness": 0.39,
+    "metallic": 0.46,
+    "emission": 0
+  },
+  "M_STBronze": {
+    "color": [
+      0.603827,
+      0.391572,
+      0.088656
+    ],
+    "texture": null,
+    "roughness": 0.78,
+    "metallic": 0,
+    "emission": 0
+  },
+  "M_STAqua": {
+    "color": [
+      0.124772,
+      0.47932,
+      0.371238
+    ],
+    "texture": null,
+    "roughness": 0.78,
+    "metallic": 0,
+    "emission": 0
+  },
+  "M_STPane": {
+    "color": [
+      0.215861,
+      0.47932,
+      0.48515
+    ],
+    "texture": null,
+    "roughness": 0.78,
+    "metallic": 0,
+    "emission": 0.062
+  },
+  "M_STGlass": {
+    "color": [
+      0.046665,
+      0.116971,
+      0.158961
+    ],
+    "texture": null,
+    "roughness": 0.39,
+    "metallic": 0,
+    "emission": 0
+  },
+  "M_STPearl": {
+    "color": [
+      0.921582,
+      0.964686,
+      0.991102
+    ],
+    "texture": null,
+    "roughness": 0.78,
+    "metallic": 0,
+    "emission": 0
+  },
+  "M_STPale": {
+    "color": [
+      0.571125,
+      0.686685,
+      0.686685
+    ],
+    "texture": null,
+    "roughness": 0.78,
+    "metallic": 0,
+    "emission": 0
+  },
+  "M_STTube": {
+    "color": [
+      0.768151,
+      1.0,
+      1.0
+    ],
+    "texture": null,
+    "roughness": 0.78,
+    "metallic": 0,
+    "emission": 1.26
+  },
+  "M_STGlow": {
+    "color": [
+      1.0,
+      0.791298,
+      0.371238
+    ],
+    "texture": null,
+    "roughness": 0.78,
+    "metallic": 0,
+    "emission": 0.91
+  },
+  "M_STBottle": {
+    "color": [
+      0.05448,
+      0.111932,
+      0.078187
+    ],
+    "texture": null,
+    "roughness": 0.78,
+    "metallic": 0,
+    "emission": 0
+  },
+  "M_STRed": {
+    "color": [
+      0.47932,
+      0.061246,
+      0.042311
+    ],
+    "texture": null,
+    "roughness": 0.78,
+    "metallic": 0,
+    "emission": 0
+  },
+  "M_STCan": {
+    "color": [
+      0.109462,
+      0.417885,
+      0.539479
+    ],
+    "texture": null,
+    "roughness": 0.78,
+    "metallic": 0,
+    "emission": 0
+  },
+  "M_STCurry": {
+    "color": [
+      0.346704,
+      0.099899,
+      0.012983
+    ],
+    "texture": null,
+    "roughness": 0.78,
+    "metallic": 0,
+    "emission": 0
+  },
+  "M_STTerra": {
+    "color": [
+      0.274677,
+      0.14996,
+      0.068478
+    ],
+    "texture": null,
+    "roughness": 0.78,
+    "metallic": 0,
+    "emission": 0
+  },
+  "M_STPink": {
+    "color": [
+      0.693872,
+      0.300544,
+      0.351533
+    ],
+    "texture": null,
+    "roughness": 0.78,
+    "metallic": 0,
+    "emission": 0
+  },
+  "M_STFoliage": {
+    "color": [
+      0.064803,
+      0.23074,
+      0.066626
+    ],
+    "texture": null,
+    "roughness": 0.78,
+    "metallic": 0,
+    "emission": 0
+  },
+  "M_STJade": {
+    "color": [
+      0.030713,
+      0.14996,
+      0.08022
+    ],
+    "texture": null,
+    "roughness": 0.78,
+    "metallic": 0,
+    "emission": 0
+  },
+  "M_STLeaf": {
+    "color": [
+      0.223228,
+      0.423268,
+      0.051269
+    ],
+    "texture": null,
+    "roughness": 0.78,
+    "metallic": 0,
+    "emission": 0
+  },
+  "M_STPond": {
+    "color": [
+      0.06301,
+      0.266356,
+      0.283149
+    ],
+    "texture": null,
+    "roughness": 0.39,
+    "metallic": 0,
+    "emission": 0
+  },
+  "M_STDeep": {
+    "color": [
+      0.030713,
+      0.122139,
+      0.162029
+    ],
+    "texture": null,
+    "roughness": 0.78,
+    "metallic": 0,
+    "emission": 0
+  },
+  "M_STRipple": {
+    "color": [
+      0.278894,
+      0.533276,
+      0.445201
+    ],
+    "texture": null,
+    "roughness": 0.78,
+    "metallic": 0,
+    "emission": 0
+  }
+}

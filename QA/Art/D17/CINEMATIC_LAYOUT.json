@@ -1,0 +1,1993 @@
+{
+  "schema_version": "cinematic-coast-6",
+  "project": "江户海湾 · 一镜漫游",
+  "notice": "23 处资产，21 处取景。吉原两处小口保留建模，不设停留镜头。坐标及尺度为制作推定。",
+  "axes": {
+    "X": "+地图东",
+    "Y": "+地图北（设计北）",
+    "Z": "+上",
+    "units": "metres; UE cm = multiply xyz by 100; Blender metres",
+    "limits_m": [
+      -1600,
+      1600,
+      -1600,
+      1600
+    ],
+    "sea_level_z_m": -3
+  },
+  "world": {
+    "width_m": 3200,
+    "height_m": 3200,
+    "footprint_km2": 10.24,
+    "core_km2": 0.75,
+    "yoshiwara_km2": 0.152,
+    "P1_loop_m_approx": 1708,
+    "exterior_buffer": "海面与远山、低层屋群延伸到3.2公里核心框以外",
+    "northern_modern_band_m": [
+      -435,
+      435,
+      -244,
+      610
+    ],
+    "sea_profile_y_x": [
+      [
+        -9800,
+        866
+      ],
+      [
+        -4760,
+        734
+      ],
+      [
+        -2900,
+        775
+      ],
+      [
+        -1600,
+        856
+      ],
+      [
+        -1400,
+        844
+      ],
+      [
+        -1220,
+        860
+      ],
+      [
+        -1150,
+        850
+      ],
+      [
+        -1000,
+        890
+      ],
+      [
+        -800,
+        900
+      ],
+      [
+        -660,
+        891
+      ],
+      [
+        -500,
+        878
+      ],
+      [
+        -260,
+        865
+      ],
+      [
+        -185,
+        868
+      ],
+      [
+        -150,
+        936
+      ],
+      [
+        -90,
+        1054
+      ],
+      [
+        -5,
+        1087
+      ],
+      [
+        120,
+        1075
+      ],
+      [
+        270,
+        1036
+      ],
+      [
+        347,
+        1100
+      ],
+      [
+        550,
+        1076
+      ],
+      [
+        686,
+        1033
+      ],
+      [
+        864,
+        971
+      ],
+      [
+        1050,
+        856
+      ],
+      [
+        1172,
+        719
+      ],
+      [
+        1266,
+        578
+      ],
+      [
+        1300,
+        380
+      ],
+      [
+        1343,
+        186
+      ],
+      [
+        1390,
+        39
+      ],
+      [
+        1480,
+        -38
+      ],
+      [
+        1580,
+        -117
+      ],
+      [
+        1730,
+        -161
+      ],
+      [
+        1850,
+        -137
+      ],
+      [
+        2000,
+        -62
+      ],
+      [
+        2140,
+        62
+      ],
+      [
+        2270,
+        301
+      ],
+      [
+        2430,
+        432
+      ],
+      [
+        2750,
+        678
+      ],
+      [
+        3290,
+        563
+      ],
+      [
+        3810,
+        407
+      ],
+      [
+        4160,
+        6
+      ],
+      [
+        4980,
+        -660
+      ],
+      [
+        10100,
+        -1040
+      ]
+    ],
+    "harbour_shelf": [
+      [
+        -1080,
+        1100,
+        1280
+      ],
+      [
+        -984,
+        1030,
+        1331
+      ],
+      [
+        -933,
+        1013,
+        1371
+      ],
+      [
+        -790,
+        1040,
+        1371
+      ],
+      [
+        -642,
+        1015,
+        1330
+      ],
+      [
+        -560,
+        1012,
+        1260
+      ],
+      [
+        -483,
+        1010,
+        1183
+      ],
+      [
+        -397,
+        1001,
+        1111
+      ],
+      [
+        -357,
+        1034,
+        1044
+      ]
+    ],
+    "tidal_walk": "G0046, G0578, G0144. Mouth faces the eastern harbour shelf. No continuous inland river.",
+    "area_notice": "3.2 km core, continuing scenery and ocean beyond. Coordinates are production assumptions."
+  },
+  "landmarks": [
+    {
+      "id": "KABUKI",
+      "参考地标": "歌舞伎町",
+      "原创功能区": "旧街核心区",
+      "center_m": [
+        -150,
+        -450
+      ],
+      "footprint_m": [
+        1000,
+        750
+      ],
+      "ground_z_m": 0,
+      "height_target_m": 12,
+      "phase": "P1",
+      "position_basis": "C",
+      "evidence_ids": [
+        "G0183",
+        "G0475",
+        "G0477",
+        "G0484",
+        "G0500",
+        "G0501",
+        "G0038"
+      ],
+      "constraint": "原作见拱形商店街、密集低层和后巷；在地图上放南侧，实际绝对方位不明；范围是重点制作预算，不是官方街区边界",
+      "interior_scope": "商店街、后巷、居民房外观、可进入小店",
+      "original_center_m": [
+        -150,
+        -450
+      ],
+      "offset_m": [
+        0,
+        0,
+        0
+      ],
+      "decision": "Preserve built position",
+      "in_tour": true
+    },
+    {
+      "id": "OFFICE_TAVERN",
+      "参考地标": "万事屋／登势酒馆",
+      "原创功能区": "双层事务所与居酒屋",
+      "center_m": [
+        -390,
+        -415
+      ],
+      "footprint_m": [
+        13,
+        16
+      ],
+      "ground_z_m": 0,
+      "height_target_m": 9,
+      "phase": "P1",
+      "position_basis": "B+C",
+      "evidence_ids": [
+        "G0021",
+        "G0034",
+        "G0024",
+        "G0025",
+        "G0026",
+        "G0188",
+        "G0189",
+        "G0193",
+        "G0430",
+        "G0432",
+        "G0826",
+        "G0845",
+        "G0293",
+        "G0294",
+        "G0295"
+      ],
+      "constraint": "B：上下层、外部楼梯、入口与客厅的局部邻接；C：街道坐标、房间未知部分与全部尺寸；不可把未证实房间连通关系当原作",
+      "interior_scope": "一层酒馆入口/吧台/卡座；二层外廊/玄关/走廊/会客办公/独立休息间，附房推定",
+      "original_center_m": [
+        -390,
+        -415
+      ],
+      "offset_m": [
+        0,
+        0,
+        0
+      ],
+      "decision": "Preserve built position",
+      "in_tour": true
+    },
+    {
+      "id": "MARKET",
+      "参考地标": "歌舞伎町商店街拱门",
+      "原创功能区": "商业街门架",
+      "center_m": [
+        20,
+        -345
+      ],
+      "footprint_m": [
+        16,
+        12
+      ],
+      "ground_z_m": 0,
+      "height_target_m": 8,
+      "phase": "P1",
+      "position_basis": "C",
+      "evidence_ids": [
+        "G0475",
+        "G0484",
+        "G0477",
+        "G0478",
+        "G0183"
+      ],
+      "constraint": "商街两道门架及现代远景有依据；门架位置与长度是设计",
+      "interior_scope": "街巷与商铺",
+      "original_center_m": [
+        20,
+        -345
+      ],
+      "offset_m": [
+        0,
+        0,
+        0
+      ],
+      "decision": "Preserve built position",
+      "in_tour": true
+    },
+    {
+      "id": "MEETING",
+      "参考地标": "町内会会议所",
+      "原创功能区": "社区会馆",
+      "center_m": [
+        -30,
+        -650
+      ],
+      "footprint_m": [
+        24,
+        28
+      ],
+      "ground_z_m": 0,
+      "height_target_m": 8,
+      "phase": "P2",
+      "position_basis": "C",
+      "evidence_ids": [
+        "G0491",
+        "G0492",
+        "G0493",
+        "G0494",
+        "G0496",
+        "G0502",
+        "G0504"
+      ],
+      "constraint": "独立公共建筑及内部会堂可按证据做原创空间，未测出准确方位",
+      "interior_scope": "门厅、会堂",
+      "original_center_m": [
+        -30,
+        -650
+      ],
+      "offset_m": [
+        0,
+        0,
+        0
+      ],
+      "decision": "Preserve built position",
+      "in_tour": true
+    },
+    {
+      "id": "FLOWER",
+      "参考地标": "赫德罗花店",
+      "原创功能区": "植被杂货铺",
+      "center_m": [
+        245,
+        -465
+      ],
+      "footprint_m": [
+        18,
+        20
+      ],
+      "ground_z_m": 0,
+      "height_target_m": 8,
+      "phase": "P1",
+      "position_basis": "B+C",
+      "evidence_ids": [
+        "G0198",
+        "G0201",
+        "G0203",
+        "G0204",
+        "G0205",
+        "G0207",
+        "G0209",
+        "G0210",
+        "G0214"
+      ],
+      "constraint": "接街、盆栽与室内植物氛围有依据；与树塔同一近邻为工作假设",
+      "interior_scope": "店面、绿植空间与炉区",
+      "original_center_m": [
+        245,
+        -465
+      ],
+      "offset_m": [
+        0,
+        0,
+        0
+      ],
+      "decision": "Preserve built position",
+      "in_tour": true
+    },
+    {
+      "id": "TREE",
+      "参考地标": "赫德罗树顶住所",
+      "原创功能区": "巨树观景居所",
+      "center_m": [
+        315,
+        -370
+      ],
+      "footprint_m": [
+        62,
+        62
+      ],
+      "ground_z_m": 2,
+      "height_target_m": 65,
+      "phase": "P2",
+      "position_basis": "A+C",
+      "evidence_ids": [
+        "G0216",
+        "G0221",
+        "G0222",
+        "G0225",
+        "G0229"
+      ],
+      "constraint": "树塔高过旧城屋顶，可俯瞰低层城区、远山和河桥；靠近旧街及河的相对关系有画面支持；具体坐标、高度为设计",
+      "interior_scope": "旋梯、观景平台；小屋可进作为后续目标",
+      "original_center_m": [
+        315,
+        -370
+      ],
+      "offset_m": [
+        0,
+        0,
+        0
+      ],
+      "decision": "Preserve built position",
+      "in_tour": true
+    },
+    {
+      "id": "HQ",
+      "参考地标": "真选组屯所",
+      "原创功能区": "城防院落",
+      "center_m": [
+        -885,
+        100
+      ],
+      "footprint_m": [
+        240,
+        215
+      ],
+      "ground_z_m": 2,
+      "height_target_m": 13,
+      "phase": "P2",
+      "position_basis": "B+C",
+      "evidence_ids": [
+        "G0036",
+        "G0037",
+        "G0630",
+        "G0633",
+        "G0646",
+        "G0651",
+        "G0696",
+        "G0713",
+        "G0734",
+        "G0735",
+        "G0742",
+        "G0766",
+        "G0771",
+        "G0791",
+        "G0793",
+        "G0854",
+        "G0862"
+      ],
+      "constraint": "U04–07 石路与前院相接。建筑组合、池岸方位与石坪连接推定。",
+      "interior_scope": "正门、石路土院、道场、售卖木廊、食堂、会议室、临池缘廊。另设和室、寝室、厠等校对机位。",
+      "original_center_m": [
+        -885,
+        100
+      ],
+      "offset_m": [
+        0,
+        0,
+        0
+      ],
+      "decision": "Preserve built position",
+      "in_tour": true,
+      "evidence_source": "ST + ST2"
+    },
+    {
+      "id": "CASTLE",
+      "参考地标": "江户城／将军府",
+      "原创功能区": "城郭政务区",
+      "center_m": [
+        -686,
+        500
+      ],
+      "footprint_m": [
+        380,
+        340
+      ],
+      "ground_z_m": 16,
+      "height_target_m": 68,
+      "phase": "P2",
+      "position_basis": "A+B+C",
+      "evidence_ids": [
+        "G0011",
+        "G0095",
+        "G0273",
+        "G0528",
+        "G0523",
+        "G0534",
+        "G0537",
+        "G0539",
+        "G0546",
+        "G0551",
+        "G0560"
+      ],
+      "constraint": "城郭位于连续低层旧城环绕的新旧城区视觉体系，主楼可辨且院落围合；绝对方位、与高塔精确夹角/距离未知。先固定西北扇区，城郭高于旧城但低于中央塔；从南部观景点进行构图复核",
+      "interior_scope": "院门、庭院缘廊、觐见厅；主楼更多楼层延后",
+      "height_note": "ground_z_m=16 applies to the keep platform. South courtyard datum Z=1.43 m. See estate.world for the offset palace.",
+      "original_center_m": [
+        -460,
+        650
+      ],
+      "offset_m": [
+        -226,
+        -150,
+        0
+      ],
+      "decision": "G0095/G0273 keep west of the skyline",
+      "in_tour": true
+    },
+    {
+      "id": "YAGYU",
+      "参考地标": "柳生宅邸",
+      "原创功能区": "西北武家园林",
+      "center_m": [
+        -1120,
+        855
+      ],
+      "footprint_m": [
+        330,
+        320
+      ],
+      "ground_z_m": 10,
+      "height_target_m": 12,
+      "phase": "P2",
+      "position_basis": "B+C",
+      "evidence_ids": [
+        "G0230",
+        "G0233",
+        "G0236",
+        "G0237",
+        "G0244",
+        "G0247",
+        "G0251",
+        "G0252",
+        "G0254",
+        "G0262",
+        "G0263",
+        "G0269"
+      ],
+      "constraint": "高空局部图能约束多院、多屋、交叉路、池园结构；山林背景支持安静边缘环境，具体地图位置设计",
+      "interior_scope": "庭院、门楼、回廊、会客和室、道场；第二庭院后续",
+      "original_center_m": [
+        -1120,
+        855
+      ],
+      "offset_m": [
+        0,
+        0,
+        0
+      ],
+      "decision": "Preserve built position",
+      "in_tour": true
+    },
+    {
+      "id": "DOJO",
+      "参考地标": "恒道馆／志村家",
+      "原创功能区": "居民习武院落",
+      "center_m": [
+        -875,
+        -815
+      ],
+      "footprint_m": [
+        180,
+        155
+      ],
+      "ground_z_m": 3,
+      "height_target_m": 10,
+      "phase": "P2",
+      "position_basis": "B+C",
+      "evidence_ids": [
+        "G0113",
+        "G0114",
+        "G0116",
+        "G0121",
+        "G0126",
+        "G0127",
+        "G0130",
+        "G0131",
+        "G0564",
+        "G0570",
+        "G0575",
+        "G0587"
+      ],
+      "constraint": "恒道馆门、道场、住宅院落与街坡有依据；选在旧街西南的居民区，不能认定原作距离",
+      "interior_scope": "门与庭院、道场、缘廊及住宅主室",
+      "original_center_m": [
+        -875,
+        -815
+      ],
+      "offset_m": [
+        0,
+        0,
+        0
+      ],
+      "decision": "Preserve built position",
+      "in_tour": true
+    },
+    {
+      "id": "GRAVE",
+      "参考地标": "志村家相关墓地",
+      "原创功能区": "山麓静园",
+      "center_m": [
+        -1180,
+        -1120
+      ],
+      "footprint_m": [
+        120,
+        100
+      ],
+      "ground_z_m": 12,
+      "height_target_m": 4,
+      "phase": "P3",
+      "position_basis": "C",
+      "evidence_ids": [
+        "G0561",
+        "G0562",
+        "G0563"
+      ],
+      "constraint": "参考山坡墓地类型；位置推定",
+      "interior_scope": "开放式路径",
+      "original_center_m": [
+        -1180,
+        -1120
+      ],
+      "offset_m": [
+        0,
+        0,
+        0
+      ],
+      "decision": "Preserve built position",
+      "in_tour": true
+    },
+    {
+      "id": "TERMINAL",
+      "参考地标": "江户中央终端／宇宙航运高塔",
+      "原创功能区": "中央空港塔",
+      "center_m": [
+        0,
+        160
+      ],
+      "footprint_m": [
+        240,
+        230
+      ],
+      "ground_z_m": 0,
+      "height_target_m": 380,
+      "phase": "P1轮廓／P3内部",
+      "position_basis": "A+C",
+      "evidence_ids": [
+        "G0007",
+        "G0076",
+        "G0038",
+        "G0096",
+        "G0118",
+        "G0428",
+        "G0172",
+        "G0177",
+        "G0574",
+        "G0152",
+        "G0154"
+      ],
+      "constraint": "明确的现代核心超高塔，与低层旧城高度反差，远处可见；设计置东北中轴，北方定义为从旧城望向现代区的概略方向，不是原作北向。航站大厅与塔的具体楼层连接由设计",
+      "interior_scope": "底座广场P2；候乘厅P3；不可默认380米塔全楼开放",
+      "original_center_m": [
+        500,
+        855
+      ],
+      "offset_m": [
+        -500,
+        -695,
+        0
+      ],
+      "decision": "G0007/G0118 skyline focus",
+      "in_tour": true
+    },
+    {
+      "id": "EMBASSY",
+      "参考地标": "漂移星大使馆",
+      "原创功能区": "河西外事馆",
+      "center_m": [
+        690,
+        35
+      ],
+      "footprint_m": [
+        160,
+        165
+      ],
+      "ground_z_m": 2,
+      "height_target_m": 25,
+      "phase": "P3",
+      "position_basis": "B+C",
+      "evidence_ids": [
+        "G0041",
+        "G0042",
+        "G0043",
+        "G0044",
+        "G0045",
+        "G0046",
+        "G0048"
+      ],
+      "constraint": "砖墙、铁门、西式馆舍、附近临水画面有依据；河西岸仅为推定以保留河岸散步与远塔视线",
+      "interior_scope": "庭院、入口大厅（可选）",
+      "original_center_m": [
+        690,
+        35
+      ],
+      "offset_m": [
+        0,
+        0,
+        0
+      ],
+      "decision": "Preserve built position",
+      "in_tour": true
+    },
+    {
+      "id": "HOSPITAL",
+      "参考地标": "三叶所在医院及医疗区",
+      "原创功能区": "现代医疗楼",
+      "center_m": [
+        460,
+        -295
+      ],
+      "footprint_m": [
+        140,
+        110
+      ],
+      "ground_z_m": 0,
+      "height_target_m": 24,
+      "phase": "P3",
+      "position_basis": "C",
+      "evidence_ids": [
+        "G0657",
+        "G0659",
+        "G0662",
+        "G0663",
+        "G0673"
+      ],
+      "constraint": "主型来自87、287，采纳296室内。平面连接及背面推定。",
+      "interior_scope": "拱棚、接诊厅、木护墙走廊、多人病房。另设单人房与诊察区对照。",
+      "original_center_m": [
+        460,
+        -295
+      ],
+      "offset_m": [
+        0,
+        0,
+        0
+      ],
+      "decision": "Preserve built position",
+      "in_tour": true,
+      "evidence_source": "HP2"
+    },
+    {
+      "id": "PORT",
+      "参考地标": "港口、码头与仓库",
+      "原创功能区": "东南物流滨水区",
+      "center_m": [
+        1240,
+        -785
+      ],
+      "footprint_m": [
+        230,
+        215
+      ],
+      "ground_z_m": 1,
+      "height_target_m": 18,
+      "phase": "P3",
+      "position_basis": "C",
+      "evidence_ids": [
+        "G0144",
+        "G0145",
+        "G0146",
+        "G0046",
+        "G0132"
+      ],
+      "constraint": "城市存在滨水港湾、桥和仓库；河流方向、港口方位与绝对距离不可直接从单镜头确定",
+      "interior_scope": "码头广场、仓库外部；一间仓库可选",
+      "original_center_m": [
+        1240,
+        -785
+      ],
+      "offset_m": [
+        0,
+        0,
+        0
+      ],
+      "decision": "Preserve built position",
+      "in_tour": true
+    },
+    {
+      "id": "YOSHIWARA",
+      "参考地标": "吉原天井、地下灯街与中心楼",
+      "原创功能区": "地下灯市",
+      "center_m": [
+        -60,
+        -1050
+      ],
+      "footprint_m": [
+        380,
+        400
+      ],
+      "ground_z_m": -112,
+      "height_target_m": 32,
+      "phase": "P2",
+      "position_basis": "A+B+C",
+      "evidence_ids": [
+        "G0274",
+        "G0283",
+        "G0284",
+        "G0285",
+        "G0286",
+        "G0287",
+        "G0288",
+        "G0306",
+        "G0311",
+        "G0322",
+        "G0323",
+        "G0324",
+        "G0337",
+        "G0351",
+        "G0352",
+        "G0390",
+        "G0391"
+      ],
+      "constraint": "YR05 狭缝、YR01 至 YR04 全开矩形边框与街景、YR06 至 YR12 机械底面为依据。夜间两扇巨门向东西平移按本片要求设计。",
+      "interior_scope": "经全开的天井连续下行，游览灯市、宽阶、中心楼中庭、和室和回廊，在吉原内收镜。",
+      "original_center_m": [
+        -60,
+        -1050
+      ],
+      "offset_m": [
+        0,
+        0,
+        -60
+      ],
+      "decision": "保持街区平面位置。街面下移 60 米，给工业周壁、门梁与下落镜头留出纵深。",
+      "original_ground_z_m": -52,
+      "in_tour": true
+    },
+    {
+      "id": "Y_GATE1",
+      "参考地标": "吉原北侧辅助口",
+      "原创功能区": "辅助通路",
+      "center_m": [
+        95,
+        -780
+      ],
+      "footprint_m": [
+        16,
+        18
+      ],
+      "ground_z_m": 0,
+      "height_target_m": 8,
+      "phase": "P2",
+      "position_basis": "C",
+      "evidence_ids": [
+        "G0283",
+        "G0287"
+      ],
+      "constraint": "地表辅助口及朝向为推定。保留现有模型，取消取景。",
+      "interior_scope": "影片经中央矩形天井进入吉原，四周保留固定盖顶。",
+      "original_center_m": [
+        95,
+        -780
+      ],
+      "offset_m": [
+        0,
+        0,
+        0
+      ],
+      "decision": "Preserve built position",
+      "in_tour": false
+    },
+    {
+      "id": "Y_GATE2",
+      "参考地标": "吉原西南辅助口",
+      "原创功能区": "辅助通路",
+      "center_m": [
+        -245,
+        -1305
+      ],
+      "footprint_m": [
+        12,
+        14
+      ],
+      "ground_z_m": 0,
+      "height_target_m": 6,
+      "phase": "P3",
+      "position_basis": "C",
+      "evidence_ids": [
+        "G0283"
+      ],
+      "constraint": "地表辅助口及朝向为推定。保留现有模型，取消取景。",
+      "interior_scope": "影片经中央矩形天井进入吉原，四周保留固定盖顶。",
+      "original_center_m": [
+        -245,
+        -1190
+      ],
+      "offset_m": [
+        0,
+        -115,
+        0
+      ],
+      "decision": "向南移 115 米，避开天井与活动门，接至南端梁以外。",
+      "in_tour": false
+    },
+    {
+      "id": "RIVER_WALK",
+      "参考地标": "江户河岸及桥梁",
+      "原创功能区": "河岸步道",
+      "center_m": [
+        820,
+        -390
+      ],
+      "footprint_m": [
+        48,
+        260
+      ],
+      "ground_z_m": -1,
+      "height_target_m": 4,
+      "phase": "P2",
+      "position_basis": "A+C",
+      "evidence_ids": [
+        "G0045",
+        "G0046",
+        "G0047",
+        "G0225"
+      ],
+      "constraint": "河道、护岸、桥、高塔望景明确。北南河道及桥位置为设计",
+      "interior_scope": "开放步道、坡道与桥",
+      "original_center_m": [
+        820,
+        -390
+      ],
+      "offset_m": [
+        0,
+        0,
+        0
+      ],
+      "decision": "Preserve built position",
+      "in_tour": true
+    },
+    {
+      "id": "DINER",
+      "参考地标": "料理店与其他商铺",
+      "原创功能区": "旧街餐馆",
+      "center_m": [
+        -225,
+        -290
+      ],
+      "footprint_m": [
+        19,
+        23
+      ],
+      "ground_z_m": 0,
+      "height_target_m": 10,
+      "phase": "P1",
+      "position_basis": "B+C",
+      "evidence_ids": [
+        "G0012",
+        "G0014",
+        "G0015",
+        "G0016",
+        "G0017",
+        "G0019"
+      ],
+      "constraint": "门楼、和室、庭院、木楼梯是通用空间类型参考；新餐馆为原创设计、位置自定",
+      "interior_scope": "座席、后厨或小院",
+      "original_center_m": [
+        -225,
+        -290
+      ],
+      "offset_m": [
+        0,
+        0,
+        0
+      ],
+      "decision": "Preserve built position",
+      "in_tour": true
+    },
+    {
+      "id": "SUB_CLINIC",
+      "参考地标": "小诊所（ヤミ医院）",
+      "原创功能区": "小型诊所",
+      "center_m": [
+        55,
+        -550
+      ],
+      "footprint_m": [
+        18,
+        13
+      ],
+      "ground_z_m": 0,
+      "height_target_m": 7,
+      "phase": "P3",
+      "position_basis": "C",
+      "evidence_ids": [
+        "G0031",
+        "G0032"
+      ],
+      "constraint": "独立于现代医院，具体邻接未定",
+      "interior_scope": "诊室（可选）",
+      "original_center_m": [
+        55,
+        -550
+      ],
+      "offset_m": [
+        0,
+        0,
+        0
+      ],
+      "decision": "Preserve built position",
+      "in_tour": true
+    },
+    {
+      "id": "TAKAMAGAHARA",
+      "参考地标": "高天原",
+      "原创功能区": "歌舞伎町临街娱乐厅",
+      "center_m": [
+        -85,
+        -380
+      ],
+      "footprint_m": [
+        34,
+        40
+      ],
+      "ground_z_m": 0,
+      "height_target_m": 13,
+      "phase": "MH",
+      "position_basis": "C",
+      "evidence_ids": [
+        "H01",
+        "H04",
+        "H05",
+        "H07",
+        "H14",
+        "H20",
+        "H21",
+        "H22",
+        "H33"
+      ],
+      "constraint": "MH 视觉证据。全城位置为地图推定。",
+      "interior_scope": "正门、金廊、台阶、卡座、主厅、吧台。控室仅见牌面。",
+      "original_center_m": [
+        -85,
+        -380
+      ],
+      "offset_m": [
+        0,
+        0,
+        0
+      ],
+      "decision": "MH proposed parcel retained",
+      "entrance_m": [
+        -85,
+        -360
+      ],
+      "in_tour": true
+    },
+    {
+      "id": "MADAO_PARK",
+      "参考地标": "MADAO的纸箱之家",
+      "原创功能区": "转角小公园",
+      "center_m": [
+        235,
+        -395
+      ],
+      "footprint_m": [
+        50,
+        44
+      ],
+      "ground_z_m": 0,
+      "height_target_m": 2.2,
+      "phase": "MH",
+      "position_basis": "C",
+      "evidence_ids": [
+        "M01",
+        "M02",
+        "M03",
+        "M04",
+        "M05",
+        "M06",
+        "M07"
+      ],
+      "constraint": "MH 视觉证据。全城位置为地图推定。",
+      "interior_scope": "户外开敞纸箱，绿电话与长椅。",
+      "original_center_m": [
+        235,
+        -395
+      ],
+      "offset_m": [
+        0,
+        0,
+        0
+      ],
+      "decision": "MH proposed parcel retained",
+      "entrance_m": [
+        210,
+        -395
+      ],
+      "in_tour": true
+    }
+  ],
+  "roads": {
+    "P1_loop_waypoints_m": [
+      [
+        -390,
+        -415
+      ],
+      [
+        -360,
+        -300
+      ],
+      [
+        -225,
+        -290
+      ],
+      [
+        20,
+        -345
+      ],
+      [
+        245,
+        -465
+      ],
+      [
+        195,
+        -610
+      ],
+      [
+        -30,
+        -650
+      ],
+      [
+        -390,
+        -620
+      ],
+      [
+        -390,
+        -415
+      ]
+    ],
+    "north_to_castle": [
+      [
+        -390,
+        -415
+      ],
+      [
+        -487,
+        -284
+      ],
+      [
+        -540,
+        38
+      ],
+      [
+        -645,
+        338
+      ]
+    ],
+    "to_HQ": [
+      [
+        -540,
+        38
+      ],
+      [
+        -760,
+        90
+      ]
+    ],
+    "to_YAGYU": [
+      [
+        -885,
+        210
+      ],
+      [
+        -1080,
+        500
+      ],
+      [
+        -1120,
+        690
+      ]
+    ],
+    "to_DOJO": [
+      [
+        -390,
+        -620
+      ],
+      [
+        -630,
+        -790
+      ],
+      [
+        -770,
+        -815
+      ]
+    ],
+    "to_terminal": [
+      [
+        20,
+        -345
+      ],
+      [
+        40,
+        -250
+      ],
+      [
+        51,
+        -222
+      ],
+      [
+        51,
+        -186
+      ],
+      [
+        109,
+        -186
+      ],
+      [
+        109,
+        67
+      ],
+      [
+        0,
+        67
+      ]
+    ],
+    "to_river": [
+      [
+        245,
+        -465
+      ],
+      [
+        500,
+        -500
+      ],
+      [
+        820,
+        -390
+      ]
+    ],
+    "to_port": [
+      [
+        820,
+        -390
+      ],
+      [
+        833,
+        -485
+      ],
+      [
+        1057,
+        -485
+      ],
+      [
+        1106,
+        -534
+      ],
+      [
+        1200,
+        -660
+      ],
+      [
+        1240,
+        -680
+      ]
+    ],
+    "to_underground": [
+      [
+        -30,
+        -650
+      ],
+      [
+        95,
+        -780
+      ]
+    ],
+    "assembly_street": [
+      [
+        95,
+        -772
+      ],
+      [
+        91,
+        -741
+      ],
+      [
+        42,
+        -714
+      ],
+      [
+        40.75,
+        -682
+      ],
+      [
+        40.75,
+        -625
+      ],
+      [
+        -30,
+        -625
+      ],
+      [
+        -30,
+        -644
+      ]
+    ]
+  },
+  "camera_tests": [],
+  "underground": {
+    "floor_z_m": -112,
+    "ceiling_z_m": -12,
+    "surface_z_m": 0,
+    "transition_note": "SECTION B。地下街区保持 392 × 412 米，天井仅中央 208 × 304 米可开。外侧仍有固定顶板。东西门扇合拢、初缝、平移、全开后摄影机下行。固定下缘标高约 −12 米。街面、尺寸、开闭运动及收纳均为制作推定。",
+    "chamber_bounds_m": [
+      -256,
+      136,
+      -1256,
+      -844
+    ],
+    "chamber_extent_m": [
+      392,
+      412
+    ],
+    "opening_bounds_m": [
+      -164,
+      44,
+      -1202,
+      -898
+    ],
+    "opening_center_m": [
+      -60,
+      -1050
+    ],
+    "opening_extent_m": [
+      208,
+      304
+    ],
+    "cover_travel_x_m": {
+      "west": -105.75,
+      "east": 105.75
+    },
+    "reference_ids": [
+      "YR01",
+      "YR02",
+      "YR03",
+      "YR04",
+      "YR05",
+      "YR06",
+      "YR07",
+      "YR08",
+      "YR09",
+      "YR10",
+      "YR11",
+      "YR12",
+      "YR13",
+      "YR14",
+      "YR15",
+      "YR16",
+      "YR17",
+      "YR18"
+    ]
+  },
+  "urban_fabric": {
+    "notice": "各风格区域可交叠。塔脚、地标、海岸和实体道路优先于矩形范围。",
+    "reference_index": "STREETSCAPE_EVIDENCE_INDEX.csv",
+    "generation_order": [
+      "地形与水面",
+      "地标占位和视线保护",
+      "道路拓扑与节点",
+      "街廓/排斥区域",
+      "地块分割",
+      "原创建筑原型及变体",
+      "街道材质/道具/植被",
+      "LOD/流送/导航及实测"
+    ],
+    "district_hints": [
+      {
+        "id": "OLD_COMMERCIAL",
+        "name": "传统商业核心",
+        "bounds_m": [
+          [
+            -650,
+            -825
+          ],
+          [
+            350,
+            -75
+          ]
+        ],
+        "typical_storeys": [
+          1,
+          3
+        ],
+        "typical_building_height_m": [
+          5,
+          12
+        ],
+        "style": "传统商铺、混合住宅、连续街壁、拱形门架、临街小店及后巷",
+        "references": [
+          "G0183",
+          "G0475",
+          "G0477",
+          "G0484",
+          "G0485",
+          "G0500",
+          "G0501"
+        ]
+      },
+      {
+        "id": "RESIDENTIAL_WEST_SOUTH",
+        "name": "旧城住宅肌理",
+        "bounds_m": [
+          [
+            -1450,
+            -1300
+          ],
+          [
+            350,
+            350
+          ]
+        ],
+        "typical_storeys": [
+          1,
+          2
+        ],
+        "typical_building_height_m": [
+          4,
+          9
+        ],
+        "style": "传统长屋与独栋瓦屋、围墙、地块错位、小院、植被；不覆盖核心商业区或地标",
+        "references": [
+          "G0001",
+          "G0002",
+          "G0003",
+          "G0004",
+          "G0008",
+          "G0010",
+          "G0105",
+          "G0712"
+        ]
+      },
+      {
+        "id": "COURTYARD_BELT",
+        "name": "武家院落及低密绿带",
+        "bounds_m": [
+          [
+            -1450,
+            -50
+          ],
+          [
+            -300,
+            1200
+          ]
+        ],
+        "typical_storeys": [
+          1,
+          2
+        ],
+        "typical_building_height_m": [
+          4,
+          12
+        ],
+        "style": "围院与传统住宅、绿植、门楼及过渡生活路；原地标优先",
+        "references": [
+          "G0002",
+          "G0233",
+          "G0251",
+          "G0252",
+          "G0630"
+        ]
+      },
+      {
+        "id": "MIXED_TRANSITION",
+        "name": "新旧混合过渡带",
+        "bounds_m": [
+          [
+            200,
+            -520
+          ],
+          [
+            880,
+            480
+          ]
+        ],
+        "typical_storeys": [
+          2,
+          6
+        ],
+        "typical_building_height_m": [
+          7,
+          26
+        ],
+        "style": "现代材料与传统瓦檐混合、多层商住、铺装、人行道、原创广告与信号装置",
+        "references": [
+          "G0010",
+          "G0107",
+          "G0781",
+          "G0782",
+          "G0786",
+          "G0789"
+        ]
+      },
+      {
+        "id": "MODERN_CORE",
+        "name": "中央塔群与向外递降的裙楼、过渡街坊",
+        "bounds_m": [
+          [
+            -435,
+            -244
+          ],
+          [
+            435,
+            610
+          ]
+        ],
+        "typical_building_height_m": [
+          25,
+          110
+        ],
+        "style": "差异化中高楼群、裙楼、玻璃金属窗带、现代主路、公共空间；保留中央终端及江户城远景视线",
+        "references": [
+          "G0005",
+          "G0006",
+          "G0076",
+          "G0117",
+          "G0118",
+          "G0778",
+          "G0779",
+          "G0780",
+          "G0787",
+          "G0867"
+        ]
+      },
+      {
+        "id": "WATERFRONT",
+        "name": "滨水及物流",
+        "approximate_corridor": "东至东北侧连续海湾，东南港区以双桥连接外港岛，岸线依据 sea_profile_y_x",
+        "typical_building_height_m": [
+          5,
+          20
+        ],
+        "style": "河岸步道、桥、护岸、树木、仓储与前坪、物流道路和停车退让",
+        "references": [
+          "G0046",
+          "G0047",
+          "G0145",
+          "G0146",
+          "G0505",
+          "G0578",
+          "G0665",
+          "G0682"
+        ]
+      },
+      {
+        "id": "UNDERGROUND_STREET_FABRIC",
+        "name": "地下灯市",
+        "bounds_m": [
+          [
+            -250,
+            -1250
+          ],
+          [
+            130,
+            -850
+          ]
+        ],
+        "floor_z_m": -112,
+        "style": "暖色灯市、楼廊与宽阶在深色工业周壁之内，开顶后仍能看见固定端梁和管线。",
+        "references": [
+          "G0283",
+          "G0285",
+          "G0286",
+          "G0287",
+          "G0306",
+          "G0311",
+          "G0322"
+        ]
+      }
+    ],
+    "road_hierarchy": [
+      {
+        "id": "OLD_MAIN",
+        "range_m": [
+          8,
+          14
+        ],
+        "meaning": "旧城主街公共净通道含街边空间"
+      },
+      {
+        "id": "OLD_LOCAL",
+        "range_m": [
+          3,
+          6
+        ],
+        "meaning": "生活道路净宽"
+      },
+      {
+        "id": "ALLEY",
+        "range_m": [
+          1.8,
+          3
+        ],
+        "meaning": "狭巷净宽，角色及相机实测"
+      },
+      {
+        "id": "COURTYARD_ACCESS",
+        "range_m": [
+          4,
+          8
+        ],
+        "meaning": "院落外围路净宽"
+      },
+      {
+        "id": "TRANSITION",
+        "range_m": [
+          12,
+          20
+        ],
+        "meaning": "公共走廊含道路及步行空间"
+      },
+      {
+        "id": "MODERN_ARTERIAL",
+        "range_m": [
+          22,
+          32
+        ],
+        "meaning": "公共走廊含车道与两侧人行道"
+      },
+      {
+        "id": "RIVER_WALK",
+        "range_m": [
+          3,
+          6
+        ],
+        "meaning": "滨水步道净宽"
+      },
+      {
+        "id": "LOGISTICS",
+        "range_m": [
+          8,
+          14
+        ],
+        "meaning": "物流道路公共净宽"
+      }
+    ],
+    "traditional_parcel_design_m": {
+      "frontage_range": [
+        3,
+        8
+      ],
+      "depth_range": [
+        5,
+        16
+      ],
+      "storey_height_range": [
+        2.8,
+        3.4
+      ],
+      "notice": "原型参数，独栋院落/街角/特殊店型另行设定，按真实尺度调整。"
+    },
+    "quality_tiers": {
+      "A": "路线首排及可接近细节与碰撞；P1a优先60–120栋组合房屋",
+      "B": "较深街坊与联络道路，中等细节；P1b可扩展200–500栋核心建筑",
+      "C": "城区远视轮廓与屋顶簇，简化几何/聚合代理；后期数百至数千可见实例/分组，不计全可玩"
+    },
+    "seed_rule": "可复现的确定性布局，重要街角人工调整，不能连续大量复制同一模型；实际 seed 与地块记录交付。",
+    "output_required": [
+      "Research/URBAN_FABRIC.md",
+      "Docs/ROAD_GRAPH.json",
+      "Docs/BLOCK_PARCELS.csv",
+      "Docs/DISTRICT_BUILD_REPORT.md"
+    ],
+    "QA_views": [
+      "D01 传统双侧商业街",
+      "D02 民居及院墙",
+      "D03 后巷与回望",
+      "D04 新旧混合现代路口",
+      "D05 河岸和远塔",
+      "D06 屋顶群；未建成不得标已测"
+    ]
+  },
+  "affected_shots_s": {
+    "KABUKI": [
+      [
+        0.0,
+        17.45
+      ],
+      [
+        42.46666666666667,
+        48.55
+      ]
+    ],
+    "OFFICE_TAVERN": [
+      [
+        17.45,
+        42.46666666666667
+      ]
+    ],
+    "DINER": [
+      [
+        48.55,
+        57.266666666666666
+      ]
+    ],
+    "MARKET": [
+      [
+        57.266666666666666,
+        61.266666666666666
+      ],
+      [
+        82.93333333333334,
+        90.4
+      ]
+    ],
+    "TAKAMAGAHARA": [
+      [
+        61.266666666666666,
+        82.93333333333334
+      ]
+    ],
+    "FLOWER": [
+      [
+        90.4,
+        91.05
+      ],
+      [
+        103.88333333333334,
+        110.28333333333333
+      ]
+    ],
+    "MADAO_PARK": [
+      [
+        91.05,
+        103.88333333333334
+      ]
+    ],
+    "TREE": [
+      [
+        110.28333333333333,
+        117.23333333333333
+      ]
+    ],
+    "HOSPITAL": [
+      [
+        117.23333333333333,
+        134.95
+      ]
+    ],
+    "RIVER_WALK": [
+      [
+        134.95,
+        141.61666666666667
+      ]
+    ],
+    "PORT": [
+      [
+        141.61666666666667,
+        148.46666666666667
+      ]
+    ],
+    "Flight": [
+      [
+        148.46666666666667,
+        153.76666666666668
+      ],
+      [
+        163.51666666666668,
+        168.61666666666667
+      ],
+      [
+        173.71666666666667,
+        178.06666666666666
+      ],
+      [
+        215.9,
+        218.16666666666666
+      ],
+      [
+        218.91666666666666,
+        219.86666666666667
+      ],
+      [
+        260.1166666666667,
+        264.31666666666666
+      ],
+      [
+        294.96666666666664,
+        300.01666666666665
+      ],
+      [
+        309.51666666666665,
+        312.28333333333336
+      ],
+      [
+        317.51666666666665,
+        324.71666666666664
+      ],
+      [
+        341.1166666666667,
+        346.68333333333334
+      ]
+    ],
+    "EMBASSY": [
+      [
+        153.76666666666668,
+        163.51666666666668
+      ]
+    ],
+    "TERMINAL": [
+      [
+        168.61666666666667,
+        173.71666666666667
+      ]
+    ],
+    "CASTLE": [
+      [
+        178.06666666666666,
+        215.9
+      ]
+    ],
+    "YAGYU": [
+      [
+        218.16666666666666,
+        218.91666666666666
+      ],
+      [
+        219.86666666666667,
+        260.1166666666667
+      ]
+    ],
+    "HQ": [
+      [
+        264.31666666666666,
+        294.96666666666664
+      ]
+    ],
+    "DOJO": [
+      [
+        300.01666666666665,
+        309.51666666666665
+      ]
+    ],
+    "GRAVE": [
+      [
+        312.28333333333336,
+        317.51666666666665
+      ]
+    ],
+    "MEETING": [
+      [
+        324.71666666666664,
+        332.3666666666667
+      ]
+    ],
+    "SUB_CLINIC": [
+      [
+        332.3666666666667,
+        341.1166666666667
+      ]
+    ],
+    "YOSHIWARA": [
+      [
+        346.68333333333334,
+        373.81666666666666
+      ]
+    ]
+  },
+  "new_links": [
+    [
+      [
+        -85,
+        -345
+      ],
+      [
+        -85,
+        -360
+      ]
+    ],
+    [
+      [
+        193,
+        -395
+      ],
+      [
+        210,
+        -395
+      ],
+      [
+        225,
+        -395
+      ]
+    ]
+  ],
+  "timing": {
+    "fps": 60,
+    "frame_start": 1,
+    "frame_end": 22429,
+    "duration_s": 373.81666666666666
+  },
+  "embassy_link": {
+    "note": "大使馆前街西接主路。道路转弯和坡度属推定，精确中线与路宽见 art_d11_axis.py 的 route()。",
+    "main_xyz_m": [
+      435,
+      32,
+      0.058
+    ],
+    "gate_xyz_m": [
+      614.5,
+      -8,
+      2.1345
+    ],
+    "mesh": "SM_ArtD11EmbassyLink"
+  }
+}

@@ -1,0 +1,15 @@
+{
+"M_G32Granite":{"color":[0.441,0.507,0.515],"texture":"stone","roughness":0.66,"metallic":0.0,"emission":0},
+"M_G32Mist":{"color":[0.524,0.577,0.546],"texture":"stone","roughness":0.54,"metallic":0.0,"emission":0},
+"M_G32Cool":{"color":[0.352,0.404,0.424],"texture":"stone","roughness":0.66,"metallic":0.0,"emission":0},
+"M_G32Edge":{"color":[0.608,0.659,0.631],"texture":"stone","roughness":0.51,"metallic":0.0,"emission":0},
+"M_G32Base":{"color":[0.258,0.31,0.306],"texture":"stone","roughness":0.74,"metallic":0.0,"emission":0},
+"M_G32Inlay":{"color":[0.018,0.022,0.025],"texture":null,"roughness":0.77,"metallic":0.0,"emission":0},
+"M_G32Cut":{"color":[0.094,0.12,0.132],"texture":null,"roughness":0.8,"metallic":0.0,"emission":0},
+"M_G32Cypress":{"color":[0.504,0.32,0.125],"texture":"grain","roughness":0.79,"metallic":0.0,"emission":0},
+"M_G32Bronze":{"color":[0.188,0.133,0.087],"texture":null,"roughness":0.45,"metallic":0.53,"emission":0},
+"M_G32Marigold":{"color":[1.0,0.67,0.043],"texture":null,"roughness":0.62,"metallic":0.0,"emission":0},
+"M_G32Coral":{"color":[0.877,0.13,0.25],"texture":null,"roughness":0.62,"metallic":0.0,"emission":0},
+"M_G32Rose":{"color":[0.964,0.357,0.527],"texture":null,"roughness":0.62,"metallic":0.0,"emission":0},
+"M_G32Cream":{"color":[0.997,0.904,0.776],"texture":null,"roughness":0.6,"metallic":0.0,"emission":0}
+}

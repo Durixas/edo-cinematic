@@ -1,0 +1,398 @@
+{
+  "M_HFGold": {
+    "color": [
+      0.768151,
+      0.473531,
+      0.052861
+    ],
+    "roughness": 0.25,
+    "metallic": 0.84,
+    "emission": 0,
+    "texture": null
+  },
+  "M_HFLustre": {
+    "color": [
+      1.0,
+      0.73791,
+      0.141263
+    ],
+    "roughness": 0.18,
+    "metallic": 0.79,
+    "emission": 0,
+    "texture": null
+  },
+  "M_HFShadowGold": {
+    "color": [
+      0.439657,
+      0.187821,
+      0.016807
+    ],
+    "roughness": 0.32,
+    "metallic": 0.9,
+    "emission": 0,
+    "texture": null
+  },
+  "M_HFScroll": {
+    "color": [
+      0.246201,
+      0.119538,
+      0.024158
+    ],
+    "roughness": 0.28,
+    "metallic": 0.6,
+    "emission": 0,
+    "texture": null
+  },
+  "M_HFBrass": {
+    "color": [
+      0.412543,
+      0.226966,
+      0.057805
+    ],
+    "roughness": 0.32,
+    "metallic": 0.7,
+    "emission": 0,
+    "texture": null
+  },
+  "M_HFCream": {
+    "color": [
+      1.0,
+      0.775822,
+      0.439657
+    ],
+    "roughness": 0.76,
+    "metallic": 0,
+    "emission": 0,
+    "texture": "lime"
+  },
+  "M_HFClay": {
+    "color": [
+      0.822786,
+      0.48515,
+      0.194618
+    ],
+    "roughness": 0.76,
+    "metallic": 0,
+    "emission": 0,
+    "texture": "lime"
+  },
+  "M_HFPale": {
+    "color": [
+      0.913099,
+      0.64448,
+      0.341914
+    ],
+    "roughness": 0.76,
+    "metallic": 0,
+    "emission": 0,
+    "texture": "lime"
+  },
+  "M_HFStone": {
+    "color": [
+      1.0,
+      0.806952,
+      0.686685
+    ],
+    "roughness": 0.59,
+    "metallic": 0,
+    "emission": 0,
+    "texture": "stone"
+  },
+  "M_HFFlute": {
+    "color": [
+      1.0,
+      0.83077,
+      0.686685
+    ],
+    "roughness": 0.34,
+    "metallic": 0,
+    "emission": 0,
+    "texture": null
+  },
+  "M_HFReveal": {
+    "color": [
+      0.309469,
+      0.171441,
+      0.093059
+    ],
+    "roughness": 0.62,
+    "metallic": 0,
+    "emission": 0,
+    "texture": null
+  },
+  "M_HFStripe": {
+    "color": [
+      0.262251,
+      0.093059,
+      0.05448
+    ],
+    "roughness": 0.64,
+    "metallic": 0,
+    "emission": 0,
+    "texture": null
+  },
+  "M_HFDoor": {
+    "color": [
+      0.23074,
+      0.043735,
+      0.025187
+    ],
+    "roughness": 0.46,
+    "metallic": 0,
+    "emission": 0,
+    "texture": "grain"
+  },
+  "M_HFPanel": {
+    "color": [
+      0.361307,
+      0.061246,
+      0.028426
+    ],
+    "roughness": 0.38,
+    "metallic": 0,
+    "emission": 0,
+    "texture": "grain"
+  },
+  "M_HFDark": {
+    "color": [
+      0.064803,
+      0.019382,
+      0.022174
+    ],
+    "roughness": 0.51,
+    "metallic": 0,
+    "emission": 0,
+    "texture": "grain"
+  },
+  "M_HFDeluxe": {
+    "color": [
+      0.132868,
+      0.033105,
+      0.039546
+    ],
+    "roughness": 0.46,
+    "metallic": 0,
+    "emission": 0,
+    "texture": "grain"
+  },
+  "M_HFSmoked": {
+    "color": [
+      0.024158,
+      0.016807,
+      0.030713
+    ],
+    "roughness": 0.21,
+    "metallic": 0.34,
+    "emission": 0,
+    "texture": null
+  },
+  "M_HFPlinth": {
+    "color": [
+      0.23074,
+      0.051269,
+      0.049707
+    ],
+    "roughness": 0.65,
+    "metallic": 0,
+    "emission": 0,
+    "texture": null
+  },
+  "M_HFLilac": {
+    "color": [
+      0.564712,
+      0.021219,
+      0.097587
+    ],
+    "roughness": 0.31,
+    "metallic": 0,
+    "emission": 0,
+    "texture": null
+  },
+  "M_HFTeal": {
+    "color": [
+      0.049707,
+      0.456411,
+      0.502886
+    ],
+    "roughness": 0.31,
+    "metallic": 0,
+    "emission": 0,
+    "texture": null
+  },
+  "M_HFFern": {
+    "color": [
+      0.051269,
+      0.396755,
+      0.127438
+    ],
+    "roughness": 0.31,
+    "metallic": 0,
+    "emission": 0,
+    "texture": null
+  },
+  "M_HFRug": {
+    "color": [
+      0.450786,
+      0.015209,
+      0.023153
+    ],
+    "roughness": 0.74,
+    "metallic": 0,
+    "emission": 0,
+    "texture": "weave"
+  },
+  "M_HFSlate": {
+    "color": [
+      0.093059,
+      0.019382,
+      0.022174
+    ],
+    "roughness": 0.51,
+    "metallic": 0,
+    "emission": 0,
+    "texture": null
+  },
+  "M_HFTile": {
+    "color": [
+      0.181164,
+      0.043735,
+      0.035601
+    ],
+    "roughness": 0.46,
+    "metallic": 0,
+    "emission": 0,
+    "texture": null
+  },
+  "M_HFNet": {
+    "color": [
+      0.052861,
+      0.013702,
+      0.012286
+    ],
+    "roughness": 0.54,
+    "metallic": 0,
+    "emission": 0,
+    "texture": null
+  },
+  "M_HFSign": {
+    "color": [
+      0.0185,
+      0.004025,
+      0.015209
+    ],
+    "roughness": 0.29,
+    "metallic": 0,
+    "emission": 0,
+    "texture": null
+  },
+  "M_HFCrimson": {
+    "color": [
+      0.456411,
+      0.016807,
+      0.019382
+    ],
+    "roughness": 0.33,
+    "metallic": 0.36,
+    "emission": 0,
+    "texture": null
+  },
+  "M_HFRing": {
+    "color": [
+      0.658375,
+      0.3564,
+      0.031896
+    ],
+    "roughness": 0.24,
+    "metallic": 0.71,
+    "emission": 0,
+    "texture": null
+  },
+  "M_HFNeon": {
+    "color": [
+      0.564712,
+      0.07036,
+      0.896269
+    ],
+    "roughness": 0.21,
+    "metallic": 0,
+    "emission": 1.12,
+    "texture": null
+  },
+  "M_HFBulb": {
+    "color": [
+      0.545724,
+      0.127438,
+      0.665387
+    ],
+    "roughness": 0.25,
+    "metallic": 0,
+    "emission": 0.94,
+    "texture": null
+  },
+  "M_HFRidge": {
+    "color": [
+      0.046665,
+      0.520996,
+      0.679542
+    ],
+    "roughness": 0.3,
+    "metallic": 0,
+    "emission": 0.76,
+    "texture": null
+  },
+  "M_HFLamp": {
+    "color": [
+      1.0,
+      0.791298,
+      0.376262
+    ],
+    "roughness": 0.18,
+    "metallic": 0,
+    "emission": 1.18,
+    "texture": null
+  },
+  "M_HFCold": {
+    "color": [
+      0.132868,
+      0.318547,
+      0.701102
+    ],
+    "roughness": 0.27,
+    "metallic": 0,
+    "emission": 0.93,
+    "texture": null
+  },
+  "M_HFSun": {
+    "color": [
+      0.955973,
+      0.863157,
+      0.508881
+    ],
+    "roughness": 0.23,
+    "metallic": 0.23,
+    "emission": 0,
+    "texture": null
+  },
+  "M_HFRoof": {
+    "color": [
+      0.093059,
+      0.036889,
+      0.051269
+    ],
+    "roughness": 0.62,
+    "metallic": 0,
+    "emission": 0,
+    "texture": null
+  },
+  "M_HFPump": {
+    "color": [
+      0.242281,
+      0.194618,
+      0.162029
+    ],
+    "roughness": 0.47,
+    "metallic": 0.43,
+    "emission": 0,
+    "texture": null
+  }
+}

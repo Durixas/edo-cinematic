@@ -1,0 +1,68 @@
+{
+  "M_HallGlaze": {
+    "color": [
+      0.47353149614800955,
+      0.5840784178911641,
+      0.4793201831008268
+    ],
+    "roughness": 0.22,
+    "metallic": 0,
+    "texture": null,
+    "emission": 0
+  },
+  "M_HallRim": {
+    "color": [
+      0.08437621154414882,
+      0.14702726649759498,
+      0.13843161503245183
+    ],
+    "roughness": 0.24,
+    "metallic": 0,
+    "texture": null,
+    "emission": 0
+  },
+  "M_HallTea": {
+    "color": [
+      0.238397573812271,
+      0.06124605423161761,
+      0.014443843596092545
+    ],
+    "roughness": 0.12,
+    "metallic": 0,
+    "texture": null,
+    "emission": 0
+  },
+  "M_HallBinding": {
+    "color": [
+      0.07036009569659588,
+      0.03560131487502034,
+      0.02315336617811041
+    ],
+    "roughness": 0.82,
+    "metallic": 0,
+    "texture": "grain",
+    "emission": 0
+  },
+  "M_HallStraw": {
+    "color": [
+      0.44520119451622786,
+      0.3277780980565422,
+      0.14995978981060856
+    ],
+    "roughness": 0.83,
+    "metallic": 0,
+    "texture": "weave",
+    "emission": 0
+  },
+  "M_HallMotif": {
+    "color": [
+      0.4072402119017367,
+      0.08021982031446832,
+      0.030713443732993635
+    ],
+    "roughness": 0.79,
+    "metallic": 0,
+    "texture": "weave",
+    "emission": 0
+  }
+}

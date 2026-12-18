@@ -49,3 +49,8 @@ __pycache__/
 .vscode/
 .idea/
 .DS_Store
+/QA/Art/D17/Review*/
+/QA/Art/D17/UHD/
+/QA/Art/D17/Preview/
+/QA/Art/D17/Check/
+/QA/Art/Refs/
